@@ -1,46 +1,28 @@
-## Building in public
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=pratikmurkumbi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=pratikmurkumbi&mode=dark&v=2026-11-11" width="100%" alt="Pratik Murkumbi 's repositories as a metro map, one line per language" />
+</picture>
 
-<div align="center">
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-# Pratik Murkumbi 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=pratikmurkumbi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=pratikmurkumbi&mode=dark&v=2026-11-11" width="100%" alt="About Pratik Murkumbi : Open-source maintainer" />
+</picture>
 
-> Technical founder
+<a href="https://github.com/pratikmurkumbi/voyagebrief"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=0&r=voyagebrief&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=0&r=voyagebrief&mode=dark&v=2026-11-11" width="49%" alt="voyagebrief: " /></picture></a> <a href="https://github.com/pratikmurkumbi/LibraryManagementSystem"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=1&r=LibraryManagementSystem&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=1&r=LibraryManagementSystem&mode=dark&v=2026-11-11" width="49%" alt="LibraryManagementSystem: " /></picture></a>
+<a href="https://github.com/pratikmurkumbi/pratikmurkumbi"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=2&r=pratikmurkumbi&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=2&r=pratikmurkumbi&mode=dark&v=2026-11-11" width="49%" alt="pratikmurkumbi: " /></picture></a> <a href="https://github.com/pratikmurkumbi/ReelList"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=3&r=ReelList&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=pratikmurkumbi&i=3&r=ReelList&mode=dark&v=2026-11-11" width="49%" alt="ReelList: An offline Android task journal built with Java and SQLite" /></picture></a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=pratikmurkumbi&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300470813%3Fu%3Dbddda71dbe7080f1bab0b293700f70f0e395e915%26v%3D4" alt="pratikmurkumbi hero visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=pratikmurkumbi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=pratikmurkumbi&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, Python, Java, CSS, JavaScript, Batchfile" />
+</picture>
 
-</div>
-
-## The point of view
-
-> Building useful things and learning in public.
-
-- 👥 **0** followers · **1** following
-
-*Small, useful work over vague claims.*
-
-## Products and proof
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/pratikmurkumbi/voyagebrief">voyagebrief</a></b></td><td>A selected project from this GitHub profile.<br/><sub>JavaScript · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/pratikmurkumbi/LibraryManagementSystem">LibraryManagementSystem</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 1 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/pratikmurkumbi/pratikmurkumbi">pratikmurkumbi</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/pratikmurkumbi/ReelList">ReelList</a></b></td><td>An offline Android task journal built with Java and SQLite<br/><sub>Java · 0 stars</sub></td></tr>
-</table>
-
-## Momentum
-
-<table>
-<tr><td align="center"><b>6</b><br/><sub>repos</sub></td><td align="center"><b>2</b><br/><sub>stars</sub></td><td align="center"><b>12</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Start a conversation
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=pratikmurkumbi&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F300470813%3Fu%3Dbddda71dbe7080f1bab0b293700f70f0e395e915%26v%3D4" alt="pratikmurkumbi social visual" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=pratikmurkumbi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=pratikmurkumbi&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 <a href="https://github.com/pratikmurkumbi">GitHub</a>
 
-<p align="center"><sub>Pratik Murkumbi  · Founder profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
